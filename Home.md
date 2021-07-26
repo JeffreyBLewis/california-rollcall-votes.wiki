@@ -1,10 +1,12 @@
 ## Welcome to the california-rollcall-votes wiki!
 
+The repository provides roll call data from the California Legislature.  The following describes how to set up a local version of the repository and use cron jobs to automatically update the data weekly.
+
 ### Deployment
 
 To deploy the roll call updater, clone the repository in an appropriate location, for example:
 
-`user@machine:/var/data_builders$ git clone`
+`user@machine:/var/data_builders$ git clone https://github.com/JeffreyBLewis/california-rollcall-votes.git`
 
 and add following two lines the following two lines to the crontab via `crontab -e`
 
